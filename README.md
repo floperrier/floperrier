@@ -12,12 +12,3 @@ V1, ou en renfort d'une équipe.
 **Disponible pour de nouvelles missions.**
 [Me contacter par mail](mailto:florian.fp.perrier@gmail.com) ·
 [Mon profil Malt](https://www.malt.fr/profile/florianperrier2)
-
----
-
-### Projets
-
-**[Frameline](https://github.com/floperrier/frameline)** — Un éditeur d'œuvres
-narratives interactives qui parle la grammaire du cinéma plutôt que celle de la
-prose ou du jeu vidéo.
-Nuxt 4 · Vue 3 · Drizzle · Postgres · Playwright — [démo](https://frameline-three.vercel.app)
